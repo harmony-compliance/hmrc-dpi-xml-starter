@@ -1,0 +1,20 @@
+{
+  "cursor": {
+    "mcpServers": {
+      "platform-xml": {
+        "url": "https://platform-xml.pen-160.workers.dev/mcp"
+      }
+    }
+  },
+  "claude_desktop": {
+    "mcpServers": {
+      "platform-xml": {
+        "command": "npx",
+        "args": [
+          "mcp-remote",
+          "https://platform-xml.pen-160.workers.dev/mcp"
+        ]
+      }
+    }
+  }
+}
