@@ -2,7 +2,7 @@
 
 Plain-English starter files for UK digital platform operators who must report sellers to HMRC.
 
-**Publisher:** Harmony UK Apps  
+**Publisher:** Harmony Compliance  
 **Contact:** [hello@harmonycompliance.co.uk](mailto:hello@harmonycompliance.co.uk)
 
 > Reference starter templates only — not regulated legal or tax advice.
@@ -81,11 +81,11 @@ In plain English:
 
 The rows in `sample-sellers.csv` are **fictional examples**, including fictional names, addresses, and tax numbers. They match the sample used by the PlatformXML “Load realistic UK sample” button. Replace them with your own seller records before you rely on any result.
 
-You can also download the blank column template from [PlatformXML](https://platform-xml.pen-160.workers.dev/template.csv).
+You can also download the blank column template from [PlatformXML](https://platform.harmonycompliance.co.uk/template.csv).
 
 ## Try it in one click
 
-1. Open [PlatformXML](https://platform-xml.pen-160.workers.dev/).
+1. Open [PlatformXML](https://platform.harmonycompliance.co.uk/).
 2. Click **Load realistic UK sample**, or upload `sample-sellers.csv` from this repo.
 3. Check the sellers and generate the XML in your browser.
 
@@ -97,14 +97,14 @@ MCP is a standard way for an AI assistant, such as Claude Desktop or Cursor, to 
 
 Free MCP endpoint:
 
-`https://platform-xml.pen-160.workers.dev/mcp`
+`https://platform.harmonycompliance.co.uk/mcp`
 
 Copy the matching block from [`mcp-config.example.json`](mcp-config.example.json).
 
 - **Cursor:** put the `cursor` block into `.cursor/mcp.json`.
 - **Claude Desktop:** put the `claude_desktop` block into `claude_desktop_config.json`. Claude Desktop uses a small local helper called `mcp-remote`, started with `npx`.
 
-More install notes: [PlatformXML install page](https://platform-xml.pen-160.workers.dev/install)
+More install notes: [PlatformXML install page](https://platform.harmonycompliance.co.uk/install)
 
 ## Licence and notice
 

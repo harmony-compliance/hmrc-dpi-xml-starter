@@ -2,7 +2,7 @@
   "cursor": {
     "mcpServers": {
       "platform-xml": {
-        "url": "https://platform-xml.pen-160.workers.dev/mcp"
+        "url": "https://platform.harmonycompliance.co.uk/mcp"
       }
     }
   },
@@ -12,7 +12,7 @@
         "command": "npx",
         "args": [
           "mcp-remote",
-          "https://platform-xml.pen-160.workers.dev/mcp"
+          "https://platform.harmonycompliance.co.uk/mcp"
         ]
       }
     }
