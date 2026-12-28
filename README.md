@@ -3,7 +3,7 @@
 Plain-English starter files for UK digital platform operators who must report sellers to HMRC.
 
 **Publisher:** Harmony UK Apps  
-**Contact:** [harmonyukapps@outlook.com](mailto:harmonyukapps@outlook.com)
+**Contact:** [hello@harmonycompliance.co.uk](mailto:harmonyukapps@outlook.com)
 
 > Reference starter templates only — not regulated legal or tax advice.
 
